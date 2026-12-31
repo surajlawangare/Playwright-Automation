@@ -36,7 +36,7 @@ class BasePage {
             fullpage : true
         });
     }
-
+   
 }
 
 module.exports = BasePage;
